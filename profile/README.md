@@ -1,9 +1,11 @@
 ## Hello World
 We are No Development, we try to code things that are useful.
+
 **Here are some project that we make:**
 - M8 web compression (compress large web pages by about 20%) 
 - PushTools (manage repos useing git and github easily)
 - PaperCut (create solana paper wallets)
+
 **The start of our venture into Rust CLI**
 - words (counting words, in rust.)
 
